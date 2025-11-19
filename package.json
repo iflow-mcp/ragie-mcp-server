@@ -1,5 +1,5 @@
 {
-  "name": "@ragieai/mcp-server",
+  "name": "@iflow-mcp/ragie-mcp-server",
   "version": "1.0.0",
   "description": "A Model Context Protocol (MCP) server for Ragie",
   "license": "MIT",

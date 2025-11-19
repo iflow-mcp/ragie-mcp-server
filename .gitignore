@@ -32,4 +32,12 @@ coverage/
 .npm
 
 # Optional eslint cache
-.eslintcache 
+.eslintcache level.log
+serverConfig.json
+*.pyc
+*.pyo
+*.pyd
+__pycache__/
+*.so
+.Python
+build/
